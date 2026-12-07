@@ -69,7 +69,8 @@
  };
  const key=document.body.dataset.service;
  const data=config[key]; if(!data)return;
- document.title=data.title+" | DunyaTrip";
+ const seoTitles={cars:"Car Rental Assistance | Airport Transfers & Travel Cars | DunyaTrip",tours:"Tours & Travel Experiences | City Tours and Holidays | DunyaTrip",umrah:"Umrah Packages from Pakistan | Umrah Travel Assistance | DunyaTrip",visa:"Visit Visa Assistance Pakistan | Tourist Visa Guidance | DunyaTrip",appointments:"Embassy Appointment Assistance Pakistan | Visa Biometrics | DunyaTrip","file-preparation":"Visa File Preparation Pakistan | Travel Documents & Checklist | DunyaTrip",insurance:"Travel Insurance Pakistan | Schengen, Family & International Cover | DunyaTrip"};
+ document.title=seoTitles[key]||data.title+" | DunyaTrip";
  document.getElementById("serviceEyebrow").textContent=data.eyebrow;
  document.getElementById("serviceHeadline").textContent=data.headline;
  document.getElementById("serviceIntro").textContent=data.intro;
